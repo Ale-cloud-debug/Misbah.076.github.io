@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameSphere | Premium Gaming Portal</title>
+    <link rel="stylesheet" href="game.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="main-header">
+        <div class="container">
+           
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="#games">Games</a></li>
+                    <li><a href="new.html">News</a></li>
+                    
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+              
+                <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Next Adventure</h1>
+            <p>Explore the latest and greatest in the gaming world</p>
+            <div class="hero-cta">
+                <a href="#games" class="btn btn-primary">Browse Games</a>
+                <a href="#reviews" class="btn btn-secondary">Read Reviews</a>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Featured Games Section -->
+    <section id="games" class="featured-games section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Games</h2>
+                <div class="filter-controls">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="action">Action</button>
+                    <button class="filter-btn" data-filter="rpg">RPG</button>
+                    <button class="filter-btn" data-filter="strategy">Strategy</button>
+                    <button class="filter-btn" data-filter="adventure">Adventure</button>
+                </div>
+            </div>
+            
+            <div class="games-grid">
+                <!-- Game 1 -->
+                <div class="game-card" data-genre="rpg">
+                    <div class="game-thumbnail">
+                        <img src="https://th.bing.com/th/id/OIP.gZwF6Jjpw50ZrdQlJKHISAHaEK?r=0&rs=1&pid=ImgDetMain" alt="Elden Ring">
+                        <div class="game-rating">9.5</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Elden Ring</h3>
+                        <div class="game-meta">
+                            <span class="game-platform"><i class="fas fa-gamepad"></i> Multi</span>
+                            <span class="game-release">2022</span>
+                        </div>
+                        <p>An epic action RPG featuring vast landscapes and intense combat.</p>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Game 2 -->
+                <div class="game-card" data-genre="action">
+                    <div class="game-thumbnail">
+                        <img src="https://th.bing.com/th/id/OIP.TldVfnF-trAnn4FNSJ42RAHaEK?r=0&rs=1&pid=ImgDetMain" alt="God of War Ragnarök">
+                        <div class="game-rating">9.4</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>God of War Ragnarök</h3>
+                        <div class="game-meta">
+                            <span class="game-platform"><i class="fab fa-playstation"></i> PS5</span>
+                            <span class="game-release">2022</span>
+                        </div>
+                        <p>Kratos and Atreus journey through the Nine Realms.</p>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Game 3 -->
+                <div class="game-card" data-genre="rpg">
+                    <div class="game-thumbnail">
+                        <img src="https://th.bing.com/th/id/OIP.IF5Au6A6X1uKYDT-SZWP_AHaD4?r=0&rs=1&pid=ImgDetMain" alt="Cyberpunk 2077">
+                        <div class="game-rating">8.5</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Cyberpunk 2077</h3>
+                        <div class="game-meta">
+                            <span class="game-platform"><i class="fab fa-windows"></i> PC</span>
+                            <span class="game-release">2020</span>
+                        </div>
+                        <p>Open-world action-adventure in the dystopian Night City.</p>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Game 4 -->
+                <div class="game-card" data-genre="rpg">
+                    <div class="game-thumbnail">
+                        <img src="https://th.bing.com/th/id/R.7180208c70feac7700525d37047af8bc?rik=eQyKKqzWvVrUmA&pid=ImgRaw&r=0" alt="Starfield">
+                        <div class="game-rating">8.7</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Starfield</h3>
+                        <div class="game-meta">
+                            <span class="game-platform"><i class="fab fa-windows"></i> PC/Xbox</span>
+                            <span class="game-release">2023</span>
+                        </div>
+                        <p>Bethesda's next-generation RPG set in space.</p>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Game 5 -->
+                <div class="game-card" data-genre="adventure">
+                    <div class="game-thumbnail">
+                        <img src="https://th.bing.com/th/id/R.b6ca80089e1932716dcf917027e6dc45?rik=ptujyweRoP2ChQ&pid=ImgRaw&r=0" alt="Zelda: Tears of the Kingdom">
+                        <div class="game-rating">9.8</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Zelda: Tears of the Kingdom</h3>
+                        <div class="game-meta">
+                            <span class="game-platform"><i class="fas fa-gamepad"></i> Switch</span>
+                            <span class="game-release">2023</span>
+                        </div>
+                        <p>Link's new adventure in the skies above Hyrule.</p>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Game 6 -->
+                <div class="game-card" data-genre="rpg">
+                    <div class="game-thumbnail">
+                        <img src="https://th.bing.com/th/id/OIP.yRKKi-5kp781vYuNP9GHnAHaEK?r=0&rs=1&pid=ImgDetMain" alt="Diablo IV">
+                        <div class="game-rating">8.9</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Diablo IV</h3>
+                        <div class="game-meta">
+                            <span class="game-platform"><i class="fas fa-gamepad"></i> Multi</span>
+                            <span class="game-release">2023</span>
+                        </div>
+                        <p>Return to Sanctuary in this dark action RPG.</p>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Game 7 -->
+                <div class="game-card" data-genre="adventure">
+                    <div class="game-thumbnail">
+                        <img src="https://th.bing.com/th/id/OIP.mjh3BccqFjl2G74qnDxHIgHaDt?r=0&rs=1&pid=ImgDetMain" alt="Hogwarts Legacy">
+                        <div class="game-rating">8.6</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Hogwarts Legacy</h3>
+                        <div class="game-meta">
+                            <span class="game-platform"><i class="fas fa-gamepad"></i> Multi</span>
+                            <span class="game-release">2023</span>
+                        </div>
+                        <p>Experience the wizarding world in this open-world RPG.</p>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Game 8 -->
+                <div class="game-card" data-genre="action">
+                    <div class="game-thumbnail">
+                        <img src="https://th.bing.com/th/id/OIP.TmyScglOy_NsgjbivJX97QHaEK?r=0&rs=1&pid=ImgDetMain" alt="Spider-Man 2">
+                        <div class="game-rating">9.1</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Spider-Man 2</h3>
+                        <div class="game-meta">
+                            <span class="game-platform"><i class="fab fa-playstation"></i> PS5</span>
+                            <span class="game-release">2023</span>
+                        </div>
+                        <p>Peter Parker and Miles Morales team up against new threats.</p>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Game 9 -->
+                <div class="game-card" data-genre="rpg">
+                    <div class="game-thumbnail">
+                        <img src="https://th.bing.com/th/id/OIP.f0G0jQB0zlZRftE0hKNJ1AHaEK?r=0&rs=1&pid=ImgDetMain" alt="The Witcher 3">
+                        <div class="game-rating">9.7</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>The Witcher 3</h3>
+                        <div class="game-meta">
+                            <span class="game-platform"><i class="fas fa-gamepad"></i> Multi</span>
+                            <span class="game-release">2015</span>
+                        </div>
+                        <p>Geralt's epic adventure in this award-winning RPG.</p>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Game 10 -->
+                <div class="game-card" data-genre="action">
+                    <div class="game-thumbnail">
+                        <img src="https://th.bing.com/th/id/OIP.bnKwTXxm8kr3NIXAPGnHSwHaEK?r=0&rs=1&pid=ImgDetMain" alt="Forza Horizon 5">
+                        <div class="game-rating">9.2</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Forza Horizon 5</h3>
+                        <div class="game-meta">
+                            <span class="game-platform"><i class="fab fa-windows"></i> PC/Xbox</span>
+                            <span class="game-release">2021</span>
+                        </div>
+                        <p>Open-world racing set in vibrant Mexico.</p>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Game 11 -->
+                <div class="game-card" data-genre="action">
+                    <div class="game-thumbnail">
+                        <img src="https://th.bing.com/th/id/OIP.J94YulO3z3hnN92e-vQNAAHaHa?r=0&rs=1&pid=ImgDetMain" alt="Halo Infinite">
+                        <div class="game-rating">8.5</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Halo Infinite</h3>
+                        <div class="game-meta">
+                            <span class="game-platform"><i class="fab fa-windows"></i> PC/Xbox</span>
+                            <span class="game-release">2021</span>
+                        </div>
+                        <p>Master Chief returns in this sci-fi FPS.</p>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Game 12 -->
+                <div class="game-card" data-genre="action">
+                    <div class="game-thumbnail">
+                        <img src="https://th.bing.com/th/id/OIP.Bq_W8pbix0YRvs-qoj1nvAHaEK?r=0&rs=1&pid=ImgDetMain" alt="Assassin's Creed Mirage">
+                        <div class="game-rating">8.3</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Assassin's Creed Mirage</h3>
+                        <div class="game-meta">
+                            <span class="game-platform"><i class="fas fa-gamepad"></i> Multi</span>
+                            <span class="game-release">2023</span>
+                        </div>
+                        <p>Return to the roots of stealth gameplay.</p>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Game 13 -->
+                <div class="game-card" data-genre="rpg">
+                    <div class="game-thumbnail">
+                        <img src="https://th.bing.com/th/id/OIP.P23li29puf3wMvL7txnjCwHaEK?r=0&rs=1&pid=ImgDetMain" alt="Final Fantasy XVI">
+                        <div class="game-rating">9.0</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Final Fantasy XVI</h3>
+                        <div class="game-meta">
+                            <span class="game-platform"><i class="fab fa-playstation"></i> PS5</span>
+                            <span class="game-release">2023</span>
+                        </div>
+                        <p>New dark fantasy chapter in the FF series.</p>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Game 14 -->
+                <div class="game-card" data-genre="action">
+                    <div class="game-thumbnail">
+                        <img src="https://th.bing.com/th/id/OIP.yq6dzzSEwOmoFBSs1KMTkgHaEK?r=0&rs=1&pid=ImgDetMain" alt="Resident Evil 4 Remake">
+                        <div class="game-rating">9.3</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Resident Evil 4 Remake</h3>
+                        <div class="game-meta">
+                            <span class="game-platform"><i class="fas fa-gamepad"></i> Multi</span>
+                            <span class="game-release">2023</span>
+                        </div>
+                        <p>Reimagined survival horror classic.</p>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Game 15 -->
+                <div class="game-card" data-genre="action">
+                    <div class="game-thumbnail">
+                        <img src="https://th.bing.com/th/id/OIP.CZRvHZwKsfb3dzdskUqvFAHaEK?r=0&rs=1&pid=ImgDetMain" alt="Mortal Kombat 1">
+                        <div class="game-rating">8.8</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Mortal Kombat 1</h3>
+                        <div class="game-meta">
+                            <span class="game-platform"><i class="fas fa-gamepad"></i> Multi</span>
+                            <span class="game-release">2023</span>
+                        </div>
+                        <p>Reboot of the legendary fighting franchise.</p>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-footer">
+                <a href="#" class="btn btn-outline">View All Games</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews-section section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Latest Reviews</h2>
+                <p>Professional critiques from our team</p>
+            </div>
+            
+            <div class="reviews-grid">
+                <!-- Review 1 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer">
+                            <img src="https://th.bing.com/th/id/OIP.l3ms8tAHlZ-qAdZ0YLaRBgHaJQ?r=0&rs=1&pid=ImgDetMain" alt="Sarah Johnson">
+                            <div class="reviewer-info">
+                                <h4>Sarah Johnson</h4>
+                                <span>Senior Game Critic</span>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span>4.5/5</span>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <h3>Elden Ring: A Masterclass in Open World Design</h3>
+                        <p>FromSoftware's latest title redefines what an open-world RPG can be, with its sprawling landscapes and rewarding exploration...</p>
+                        <a href="#" class="read-more">Read Full Review</a>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer">
+                            <img src="https://th.bing.com/th/id/OIP.cnYWCu1-jPeHbIvFeXf4TAHaE8?r=0&rs=1&pid=ImgDetMain" alt="Michael Chen">
+                            <div class="reviewer-info">
+                                <h4>Michael Chen</h4>
+                                <span>Lead Reviewer</span>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>5/5</span>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <h3>The Witcher 3: Still the Gold Standard for RPGs</h3>
+                        <p>Even years after its release, CD Projekt Red's masterpiece continues to set the bar for narrative depth and world-building...</p>
+                        <a href="#" class="read-more">Read Full Review</a>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer">
+                            <img src="https://th.bing.com/th/id/OIP.QM-kJ8Whe3KLEP9YRO4q5gHaHa?r=0&rs=1&pid=ImgDetMain" alt="David Martinez">
+                            <div class="reviewer-info">
+                                <h4>David Martinez</h4>
+                                <span>Action Game Specialist</span>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span>4/5</span>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <h3>Spider-Man 2: Swinging to New Heights</h3>
+                        <p>Insomniac Games delivers another spectacular superhero adventure with improved web-swinging and dual protagonists...</p>
+                        <a href="#" class="read-more">Read Full Review</a>
+                    </div>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer">
+                            <img src="https://th.bing.com/th/id/OIP.iKaoXq64mrQTC4Yb6pERmwHaJb?r=0&o=7rm=3&rs=1&pid=ImgDetMain" alt="Emily Wilson">
+                            <div class="reviewer-info">
+                                <h4>Emily Wilson</h4>
+                                <span>RPG Expert</span>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>5/5</span>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <h3>Zelda: Tears of the Kingdom - A Masterpiece Reinvented</h3>
+                        <p>Nintendo takes the Breath of the Wild formula and expands it vertically, creating an even more impressive sandbox...</p>
+                        <a href="#" class="read-more">Read Full Review</a>
+                    </div>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer">
+                            <img src="https://th.bing.com/th/id/OIP.spPfsDZhok1Dqmyop3jh5gHaEc?r=0&o=7rm=3&rs=1&pid=ImgDetMain" alt="James Peterson">
+                            <div class="reviewer-info">
+                                <h4>James Peterson</h4>
+                                <span>FPS Specialist</span>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span>4/5</span>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <h3>Halo Infinite: A Return to Form</h3>
+                        <p>343 Industries brings Master Chief back with a satisfying campaign and excellent multiplayer, though with some missed opportunities...</p>
+                        <a href="#" class="read-more">Read Full Review</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Subscribe to our newsletter for the latest gaming news and reviews</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>GameSphere</h3>
+                    <p>Your premier destination for gaming news, reviews, and community.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#games">Games</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 GameSphere. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
